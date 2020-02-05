@@ -27,4 +27,15 @@ _Tilstede: Johan, Kristine, Olav, Terje._
 
 ***
 
+**Møtereferat 05. februar**
+
+På dette møtet presenterte Olav og Johan koden de hadde skrevet så langt, og gruppen jobbet videre sammen med parkoding for å ferdigstille koden for første iterasjon. Vi møtte på utfordringer med å decouple koden og sette opp klassene mer separat, her må vi fortsette å videreutvikle i neste iterasjon for å forbedre koden. Vi gikk igjennom rapporten for å sikre at alle var enige og fornøyd med innholdet. 
+
+_Tilstede: Johan, Kristine, Olav, Terje._
+
+
+***
+
+
+
 
