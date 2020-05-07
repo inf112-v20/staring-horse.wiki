@@ -2,20 +2,50 @@
 
 ### Manual tests for visual elements
 
-Prerequisite:
+Prerequisite for all tests:
+* Select Debug mode on the main menu and difficulty level. With the map selector on the main menu, select Test_Map.tmx, then press New Game. You are the orange robot, the blue robot is an AI player.
 
-* Select Debug mode on the main menu and difficulty level Easy. With the map selector on the main menu, select Test_Map.tmx, then press New Game.
+**Conveyors, gears, flag tests**
 
 Test steps:
-* Using the arrow keys to move around...
-* Press space to check conveyors, gears, flags and wrenches.
+* Using arrow keys to move around, visit the following tiles to check their behaviour; conveyor tiles, gear tiles and flag tiles. Press space key to simulate end of program card action to see behaviour.   
 
 Expected behaviour:
-* Conveyor:
-* Express Conveyor:
-* Flag:
-* Gear:
-* Hole:
-* Laser:
-* Walls:
-* Wrench:
+* Conveyors: Yellow conveyor should move robot one tile in the direction the conveyor arrows are facing. Blue express conveyors should move robot 2 tiles. Corners and junctions should rotate robot 90 degrees in the arrows' direction.
+
+* Flag: For each flag visited, in the correct order, the robots' flag counter (text area below the map) should increase by 1. The last flag the robot visited will be its respawn point if it falls in a hole or outside the map, as well as increasing its HP by 1 if HP is below 10.
+
+* Gear: Red gears should rotate robot 90 degrees to the left, the green gears 90 degrees to the right.
+
+**Hole test**
+
+Test steps:
+* Use arrow keys to move the robot onto a hole tile. 
+
+Expected behaviour:
+* Hole: When moving onto a hole tile the life counter (in text area below the map) should decrease by 1, and the robot should respawn either on a respawn-point or if the robot has visited a flag, the last flag visited should be its respawn-point.
+
+**Laser test**
+
+Test steps:
+* Using the arrow keys, position your robot 8 tiles away in front of AI robot and pick 5 cards, e.g. turn left and turn right, move one, move two and u-turn to ensure you stay in front of the AI to be hit by laser. 
+
+Expected behaviour:
+*Laser: When robot is hit by laser, either from another robot or wall laser, HP is reduced by 1 for each hit.
+
+**Wrench test**
+
+Test steps:
+* After getting damage from laser, use arrow keys to move onto a wrench tile. Press space to see wrench behaviour.
+
+Expected behaviour:
+* Wrench: Will increase HP by 1, if HP is less than 10.
+
+
+**Wall test**
+
+Test steps:
+* Use arrow keys to move towards the different types of wall tiles.
+
+Expected behaviour:
+* Walls: Should stop robots and lasers from moving past them. 
