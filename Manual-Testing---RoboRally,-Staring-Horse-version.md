@@ -31,6 +31,7 @@ Test steps:
 * Using the arrow keys, position your robot 8 tiles away in front of AI robot and pick 5 cards, e.g. turn left and turn right, move one, move two and u-turn to ensure you stay in front of the AI to be hit by laser. 
 
 Expected behaviour:
+
 *Laser: When robot is hit by laser, either from another robot or wall laser, HP is reduced by 1 for each hit.
 
 **Wrench test**
