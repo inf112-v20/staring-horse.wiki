@@ -5,7 +5,7 @@
 Prerequisite for all tests:
 * Select Debug mode on the main menu and difficulty level. With the map selector on the main menu, select Test_Map.tmx, then press New Game. You are the orange robot, the blue robot is an AI player.
 
-**Conveyors, gears, flag tests**
+**Conveyor, gear, flag tests**
 
 Test steps:
 * Using arrow keys to move around, visit the following tiles to check their behaviour; conveyor tiles, gear tiles and flag tiles. Press space key to simulate end of program card action to see behaviour.   
