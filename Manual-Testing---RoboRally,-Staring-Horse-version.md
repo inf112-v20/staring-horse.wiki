@@ -32,7 +32,7 @@ Test steps:
 
 Expected behaviour:
 
-*Laser: When robot is hit by laser, either from another robot or wall laser, HP is reduced by 1 for each hit.
+* Laser: When robot is hit by laser, either from another robot or wall laser, HP is reduced by 1 for each hit.
 
 **Wrench test**
 
