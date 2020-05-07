@@ -28,11 +28,13 @@ Expected behaviour:
 **Robot laser and Wall laser test**
 
 Test steps:
-* Robot laser: Using the arrow keys, position your robot 8 tiles away in front of AI robot and pick 5 cards, e.g. turn left and turn right, move one, move two and u-turn to ensure you stay in front of the AI long enough to be hit by the laser. 
+* Robot laser: Using the arrow keys, position your robot 8 tiles away in front of AI robot and pick 5 cards, e.g. turn left and turn right, move one, move two and u-turn to ensure you stay in front of the AI long enough to be hit by the laser.
+* Robot laser: It is also possible to move in front of the AI robot using the arrow keys, and then press space to show behaviour. This will however not show the laser beam, but is a quicker way of testing the behaviour. 
+
 * Wall laser: Using the arrow keys, move in front of a wall laser, robot facing the laser. Pick 5 cards, e.g. turn left, turn right, move one, back up, u-turn to ensure you stay in front of the laser long enough to be hit by the laser.  
 
 Expected behaviour:
-* Laser: When robot is hit by laser HP is reduced by 1 for each hit.
+* Laser: When robot is hit by laser, HP is reduced by 1 for each hit.
 
 **Wrench test**
 
