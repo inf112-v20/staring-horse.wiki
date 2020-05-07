@@ -3,7 +3,7 @@
 ### Manual tests for visual elements
 
 Prerequisite for all tests:
-* Select Debug mode on the main menu and difficulty level. With the map selector on the main menu, select Test_Map.tmx, then press New Game. You are the orange robot, the blue robot is an AI player.
+* Select Debug mode on the main menu and difficulty level; easy, medium or hard. With the map selector on the main menu, select Test_Map.tmx, then press New Game. You are the orange robot, the blue robot is an AI player.
 
 **Conveyor, gear, flag tests**
 
