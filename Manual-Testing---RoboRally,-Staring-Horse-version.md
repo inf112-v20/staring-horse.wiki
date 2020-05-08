@@ -5,6 +5,10 @@
 Prerequisite for all tests:
 * Select Debug mode on the main menu and difficulty level; easy, medium or hard. With the map selector on the main menu, select Test_Map.tmx, then press New Game. You are the orange robot, the blue robot is an AI player.
 
+**Quit and Full Screen test**
+* Press Q to quit game
+* Press F for full screen
+
 **Conveyor, gear, flag tests**
 
 Test steps:
